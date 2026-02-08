@@ -1,0 +1,66 @@
+/* the [tag].[class] is a way to target specific elements while using the same class :D */
+
+body.room {
+  background-color: #ffffff;
+  background-image: none; /* the image will appear if this isn't here */
+}
+
+p.room {
+  color: #000000;
+}
+
+a.room {
+  background-color: #ffffff;
+  color: #000000;
+  border: 2px solid black;
+}
+
+h1.room {
+  color: #000000;
+}
+
+body.cubicles {
+  background-image: url('https://uploads.onecompiler.io/44bctfaut/44bctk3wd/flickeringfluorescent.jpg');
+}
+
+p.cubicles {
+  color: #520500;
+}
+
+a.cubicles {
+  color: #000000;
+  background-color: #520500;
+  border-color: #000000;
+}
+
+body {
+  padding: 25px;
+  text-align: center; /* centers text */
+  background-image: url('https://uploads.onecompiler.io/44bctfaut/44bctk3wd/download.jpg');
+  height: 900px; /* to force-fill the entire page vertically, and then some (for sneaky little hint purposes) */
+  background-repeat: no-repeat; /* image only appears once */
+  background-attachment: scroll; /* not everybody's favourite, but the bg scrolls with the viewport, which i think is pretty neat */
+  background-position: center; /* centers image (:0 */
+  background-size: cover; /* fills page horizontally */
+}
+
+.title {
+	color: #520500; /* font colour */
+	font-size: 60px; /* self-explanatory */
+	font-variant: small-caps; /* all letters are capitalized, originally "lowercase" letters will appear as smaller uppercase letters */
+}
+
+p {
+  color: #382220;
+  font-size: 30px;
+}
+
+a {
+  margin-top: 75px; /* margin targets space AROUND elements, this property targets only the space on top */
+  background-color: #382220; /* self-eplanatory */
+  border: 2px solid #382220; /* short hand property to target border; order: border-width border-style border-color */
+  color: #ffffff;
+  text-decoration: none; /* removes default underline */
+  padding: 5px; /* targets space INSIDE elements, in between content */
+  border-radius: 3px; /* rounds corners */
+}
